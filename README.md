@@ -40,6 +40,13 @@ Password:
 
 ---
 
+
+ Assumptions :
+
+1. Authentication is implemented using dummy session storage.
+2. No real backend/database is used.
+3. API routes are mocked locally.
+
 ## Installation & Setup
 
 Clone the repository:
